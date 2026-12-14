@@ -520,7 +520,7 @@ Quality planning and process monitoring connect across the management framework:
 - [[07_Estimation_and_Planning|Planning and Estimating]]: Quality planning is embedded in project planning
 - [[08_Risk_Management_and_Control|Tracking and Adjusting]]: Process metrics feed project tracking
 - [[10_Quality_Planning_and_Process_Monitoring|Monitoring and Control]]: Quality gates enforce control checkpoints
-- [[07_Risk_Management|Risk Management]]: Quality risks require identification and mitigation
+- [Risk Management](https://github.com/oat431/occupation-knowledge/blob/main/13_SCRIBE_AND_RECORD_KEEPER/software_engineer/02_Senior_Software_Engineer/04_Delivery_and_Execution/07_Risk_Management.md): Quality risks require identification and mitigation
 - [[07_Measurement_and_Metrics|Measurement and Evaluation]]: Metrics program supports quality measurement
 - [[09_Software_Acquisition_Management|Software Acquisition Management]]: Vendor quality monitoring
 

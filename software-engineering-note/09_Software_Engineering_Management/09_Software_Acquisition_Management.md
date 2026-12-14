@@ -340,7 +340,7 @@ Software acquisition management intersects with multiple management disciplines:
 - [[08_Risk_Management_and_Control|Tracking and Adjusting]]: Vendor deliverables require monitoring
 - [[10_Quality_Planning_and_Process_Monitoring|Monitoring and Control]]: Contract compliance oversight
 - [[../08_Software_Configuration_Management/Software Configuration Management Overview|Configuration and Change Management]]: COTS version and configuration tracking
-- [[07_Risk_Management|Risk Management]]: Acquisition-specific risk identification and response
+- [Risk Management](https://github.com/oat431/occupation-knowledge/blob/main/13_SCRIBE_AND_RECORD_KEEPER/software_engineer/02_Senior_Software_Engineer/04_Delivery_and_Execution/07_Risk_Management.md): Acquisition-specific risk identification and response
 - [[07_Measurement_and_Metrics|Measurement and Evaluation]]: Vendor performance metrics
 
 ---

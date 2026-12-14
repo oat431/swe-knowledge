@@ -937,7 +937,7 @@ Level 5: Autonomous/Adaptive AI   → "System decides and acts"
 
 ## Related Notes
 
-- [[../../../career-path/09_Data_and_ML_Engineer/02_Data_Modeling_and_Design/00_overview|Data Modeling]]
+- [Data Modeling](https://github.com/oat431/occupation-knowledge/blob/main/13_SCRIBE_AND_RECORD_KEEPER/software_engineer/09_Data_and_ML_Engineer/02_Data_Modeling_and_Design/00_overview.md)
 - [[AI Overview|Machine Learning Fundamentals]]
 - [[Database Overview|Database Systems]]
 - [[Software Architecture Overview|Software Architecture]]

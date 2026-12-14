@@ -85,7 +85,7 @@ Every folder's Overview is a one-page map: start there, then dive into the deep 
 | **New to software engineering** | [[01_Software_Requirements/Software Requirements Overview\|Requirements (01)]] -> [[02_Software_Architecture/Software Architecture Overview\|Architecture (02)]] -> [[03_Software_Design/Software Design Note Overview\|Design (03)]] -> [[04_Software_Construction/Software Construction Overview\|Construction (04)]] -> [[05_Software_Testing/Software Testing Overview\|Testing (05)]] -> [[06_Software_Engineering_Operations/Software Engineering Operations Overview\|Operations (06)]] -> [[07_Software_Maintenance/Software Maintenance Overview\|Maintenance (07)]]: the life cycle spine, in order |
 | **Fast orientation** | The [[10_Software_Engineering_Process/Software Methodology - Overview\|Process (10)]] and [[12_Software_Quality/Software Quality Overview\|Quality (12)]] overviews for context, then open the KA that matches your current problem |
 | **Practitioner refresher** | Open the overview for the KA you are dealing with; use its note index and coverage map to pick exactly the notes you need |
-| **Career and interview preparation** | [[00_Career_Path_Overview\|Career Paths]]: choose a role, then map its skill areas back to the KAs here (for example, SRE -> 06 Operations; Security Engineer -> 13 Security) |
+| **Career and interview preparation** | [Career Paths](https://github.com/oat431/occupation-knowledge/blob/main/13_SCRIBE_AND_RECORD_KEEPER/software_engineer/00_path.md): choose a role, then map its skill areas back to the KAs here (for example, SRE -> 06 Operations; Security Engineer -> 13 Security) |
 | **Full curriculum** | All 15 overviews as a first pass, then KA by KA in order, using each coverage map as a checklist |
 
 ---
@@ -95,5 +95,5 @@ Every folder's Overview is a one-page map: start there, then dive into the deep 
 - [[Software Engineering Note Content]]: the master tracker (coverage, gaps, priorities)
 - [[SWEBOK v4 - Overview]] and [[00_Introduction|Introduction to SWEBOK v4]]: the standard this vault is organized around
 - [[Body of Knowledge - Overview]]: the vault's other bodies of knowledge (PMBOK, BABOK, CyBOK, DMBOK, SEBoK)
-- [[00_Career_Path_Overview|Career Paths]]: where these knowledge areas can take a career
+- [Career Paths](https://github.com/oat431/occupation-knowledge/blob/main/13_SCRIBE_AND_RECORD_KEEPER/software_engineer/00_path.md): where these knowledge areas can take a career
 - Foundations: [[Computing Foundation Overview|Computing Foundations (16)]], [[Math For SE Note Overview|Mathematical Foundations (17)]], [[Engineering Foundation Overview|Engineering Foundations (18)]]

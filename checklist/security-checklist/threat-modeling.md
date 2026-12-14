@@ -2,7 +2,7 @@
 
 > **Threat modeling** is the deliberate process of identifying, rating, and treating security threats *before* writing code. It is a session that happens, not a document that exists; though the document captures decisions for future teams.
 > The master checklist ([[security]]) §1 says "do threat modeling." This file is *how* to actually do it.
-> Deep references: STRIDE, PASTA, attack trees → [[../../career-path/08_Security_Engineer/01_Threat_Modeling_and_Risk/00_overview|01 Threat Modeling and Risk]].
+> Deep references: STRIDE, PASTA, attack trees → [01 Threat Modeling and Risk](https://github.com/oat431/occupation-knowledge/blob/main/13_SCRIBE_AND_RECORD_KEEPER/software_engineer/08_Security_Engineer/01_Threat_Modeling_and_Risk/00_overview.md).
 > Last updated: 2026-08-07
 
 ---
@@ -159,6 +159,6 @@
 ## Sources
 
 - Master checklist: [[security]] §1.
-- Deep reference: [[../../career-path/08_Security_Engineer/01_Threat_Modeling_and_Risk/00_overview|01 Threat Modeling and Risk]].
+- Deep reference: [01 Threat Modeling and Risk](https://github.com/oat431/occupation-knowledge/blob/main/13_SCRIBE_AND_RECORD_KEEPER/software_engineer/08_Security_Engineer/01_Threat_Modeling_and_Risk/00_overview.md).
 - Frameworks: STRIDE (Microsoft), PASTA, LINDDUN, Attack Trees (Bruce Schneier).
 - Risk templates: [[Risk-Assessment-Report-Security]], [[Risk-Treatment-Plan]], [[Threat-Model]], [[Abuse-Misuse-Cases]].

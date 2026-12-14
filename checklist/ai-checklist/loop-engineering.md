@@ -3,7 +3,7 @@
 > Designing the **outer loop** around your agents, the system that finds the work, hands it out, checks the result, records what's done, and decides what happens next. Design once, instead of prompting per turn.
 > The inner loop (gather context → act → verify) ships with the model and the harness. **The outer loop is yours to build**, and it's the difference between an agent floor that runs for days and one that melts by morning.
 > Siblings: [[graph-engineering|Graph Engineering]] (the topology above the loop), [[general-agents-driven]] §6 (verification loops), [[claude-driven]] (steering stack), [[ai]] §4 (agents & tool use).
-> Deep dive in the vault: [[career-path/18_Applied_AI_Engineer/01_LLM_Application_Patterns/03_Agent_Loops_and_Orchestration|Agent Loops and Orchestration]].
+> Deep dive in the vault: [Agent Loops and Orchestration](https://github.com/oat431/occupation-knowledge/blob/main/13_SCRIBE_AND_RECORD_KEEPER/software_engineer/18_Applied_AI_Engineer/01_LLM_Application_Patterns/03_Agent_Loops_and_Orchestration.md).
 > Last updated: 2026-09-17 (new file; synthesized from Anthropic's harness guidance, the Osmani loop anatomy, and the mid-2026 loop-engineering discourse)
 
 ---
@@ -158,5 +158,5 @@ Before letting a loop run unattended even once:
 - Anthropic: "Building effective agents" (2024-12): workflows vs agents, simplicity/transparency/ACI principles, stopping conditions, sandboxed testing, compounding-error caution.
 - TrueFoundry: "Loop Engineering at Enterprise Grade: From Laptop Loops to Governed Runtimes" (2026-06) and its fleet-scale sequel (2026-07): the laptop-loop anatomy (scheduled automations, isolated workspaces, skills, MCP connectors, maker/checker sub-agents, state outside the context window); the enterprise gap (durable runtime, identity, budgets, guardrails, per-step traces).
 - Addy Osmani: loop-engineering essay naming the anatomy (2026-06, as summarized by TrueFoundry); boris Cherny / Peter Steinberger on loops as the actual job (June 2026 discourse).
-- The vault: [[career-path/18_Applied_AI_Engineer/01_LLM_Application_Patterns/03_Agent_Loops_and_Orchestration|Agent Loops and Orchestration]]: three bounds, fail-closed exits, orchestration ladder, loop governance table.
+- The vault: [Agent Loops and Orchestration](https://github.com/oat431/occupation-knowledge/blob/main/13_SCRIBE_AND_RECORD_KEEPER/software_engineer/18_Applied_AI_Engineer/01_LLM_Application_Patterns/03_Agent_Loops_and_Orchestration.md): three bounds, fail-closed exits, orchestration ladder, loop governance table.
 - Complements: [[graph-engineering]] (topology), [[general-agents-driven]] (agent-driven dev), [[ai]] §4 (agents & tool use), [[claude-driven]] (per-tool steering), [[ai-evaluation]] (evals for loops).

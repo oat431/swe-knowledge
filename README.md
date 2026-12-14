@@ -2,9 +2,9 @@
 
 My software engineering knowledge Obsidian vault: a lifelong project to relearn software engineering in the AI era, built on **SWEBOK v4** as the spine.
 
-SWEBOK defines the 15 Knowledge Areas of the discipline. This vault studies each one, fills the foundations SWEBOK assumes (computing, math, engineering), extends outward into the other major Bodies of Knowledge, and turns all of it into practical career maps and shipping checklists.
+SWEBOK defines the 15 Knowledge Areas of the discipline. This vault studies each one, fills the foundations SWEBOK assumes (computing, math, engineering), extends outward into the other major Bodies of Knowledge, and turns all of it into shipping checklists. The software engineering career maps now live in [occupation-knowledge](https://github.com/oat431/occupation-knowledge/tree/main/13_SCRIBE_AND_RECORD_KEEPER/software_engineer).
 
-**~1,830 notes across 8 sub-vaults.** Every sub-vault has one Overview note that is the entry point.
+**~810 notes across 7 sub-vaults.** Every sub-vault has one Overview note that is the entry point.
 
 ---
 
@@ -17,7 +17,7 @@ SWEBOK defines the 15 Knowledge Areas of the discipline. This vault studies each
 | [computing-foundation-note/](https://github.com/oat431/swe-knowledge/blob/main/computing-foundation-note/Computing%20Foundation%20Overview.md) | SWEBOK Ch 16 Computing Foundations: architecture, algorithms, OS, DB, networks, HCI, AI | 138 |
 | [math-for-software-engineering-note/](https://github.com/oat431/swe-knowledge/blob/main/math-for-software-engineering-note/Math%20For%20SE%20Note%20Overview.md) | SWEBOK Ch 17 Mathematical Foundations: logic, proofs, graphs, FSMs, probability | 14 |
 | [engineering-foundation-note/](https://github.com/oat431/swe-knowledge/blob/main/engineering-foundation-note/Engineering%20Foundation%20Overview.md) | Physics & math fundamentals (Moaveni) + SWE process foundations (Pfleeger & Atlee) | 30 |
-| [career-path/](https://github.com/oat431/swe-knowledge/blob/main/career-path/00_Career_Path_Overview.md) | 19 career paths from Software Engineer to Forward Deployed Engineer | 1,042 |
+| [career-path/](https://github.com/oat431/swe-knowledge/blob/main/career-path/README.md) | **Moved** to [occupation-knowledge](https://github.com/oat431/occupation-knowledge/tree/main/13_SCRIBE_AND_RECORD_KEEPER/software_engineer); only a pointer note is left | 1 |
 | [checklist/](https://github.com/oat431/swe-knowledge/blob/main/checklist/Overview.md) | 12 reference checklists + the ship-day checklists you actually tick | 83 |
 | [document-template/](https://github.com/oat431/swe-knowledge/blob/main/document-template/00_Essential%20Document/Essential%20Documents%20-%20Overview.md) | Essential-document checklists per BOK + 3 project-size profiles | 11 |
 
@@ -38,7 +38,6 @@ flowchart TD
     end
 
     subgraph APPLIED["Applied: how it is used"]
-        CP["career-path\n19 roles"]
         CK["checklist\nship-day checklists"]
         DT["document-template\nessential documents"]
     end
@@ -46,9 +45,7 @@ flowchart TD
     CF --> SE
     MF --> SE
     EF --> SE
-    SE --> CP
     SE --> CK
-    BOK --> CP
     BOK --> DT
     CK --> DT
 ```
@@ -56,7 +53,7 @@ flowchart TD
 - **Foundations** fill what SWEBOK assumes you already know.
 - **software-engineering-note** is the main study vault, one folder per SWEBOK Knowledge Area.
 - **body-of-knowledge** is the reference shelf: the same knowledge viewed as industry standards.
-- **career-path**, **checklist**, and **document-template** turn knowledge into action.
+- **checklist** and **document-template** turn knowledge into action. Career paths live in [occupation-knowledge](https://github.com/oat431/occupation-knowledge/tree/main/13_SCRIBE_AND_RECORD_KEEPER/software_engineer).
 
 ---
 
@@ -108,7 +105,7 @@ Two parts: physics and math fundamentals (*Engineering Fundamentals* by Moaveni)
 
 ### career-path
 
-Entry: [Software Engineering Career Paths](https://github.com/oat431/swe-knowledge/blob/main/career-path/00_Career_Path_Overview.md)
+**Moved (2026-12-14)** to [occupation-knowledge/13_SCRIBE_AND_RECORD_KEEPER/software_engineer/](https://github.com/oat431/occupation-knowledge/tree/main/13_SCRIBE_AND_RECORD_KEEPER/software_engineer), entry [00_path](https://github.com/oat431/occupation-knowledge/blob/main/13_SCRIBE_AND_RECORD_KEEPER/software_engineer/00_path.md). The folder here keeps only a README that points there.
 
 Nineteen roles in five families: technical individual contributor (Senior, Staff, Principal/Distinguished), technical leadership (Tech Lead, Software Architect), operations & security (SRE/Platform, Security), data & quality (Data/ML, Quality & Test), and management, product & consulting (EM, TPM, PM, Program Manager, Solutions Architect, Dev Advocate, Independent Consultant, Applied AI Engineer, Forward Deployed Engineer). Each role folder has a `00_overview` plus capability-area modules with topic notes, readable at overview level or studied end to end.
 
@@ -130,7 +127,7 @@ Essential-document checklists per BOK (SWEBOK, PMBOK, SEBOK, BABOK, CyBOK, DMBOK
 
 - **Studying the discipline:** start at [Software Engineering Note Content](https://github.com/oat431/swe-knowledge/blob/main/software-engineering-note/Software%20Engineering%20Note%20Content.md), pick a Knowledge Area, follow its Overview note.
 - **New software engineer reading path:** SWEBOK essentials then PMBOK essentials (see [Body of Knowledge: Overview](https://github.com/oat431/swe-knowledge/blob/main/body-of-knowledge/Body%20of%20Knowledge%20-%20Overview.md) for paths).
-- **Planning a career move:** [career-path/00_Career_Path_Overview](https://github.com/oat431/swe-knowledge/blob/main/career-path/00_Career_Path_Overview.md) then a role's `00_overview` then its capability modules.
+- **Planning a career move:** [software_engineer/00_path](https://github.com/oat431/occupation-knowledge/blob/main/13_SCRIBE_AND_RECORD_KEEPER/software_engineer/00_path.md) in occupation-knowledge, then a role's `00_overview`, then its capability modules.
 - **Shipping this week:** open a checklist in [checklist/](https://github.com/oat431/swe-knowledge/blob/main/checklist/Overview.md), tick every box, and jump into the vault for anything unticked.
 - **Starting a project:** pick the matching profile in [document-template/](https://github.com/oat431/swe-knowledge/blob/main/document-template/00_Essential%20Document/Essential%20Documents%20-%20Overview.md).
 
