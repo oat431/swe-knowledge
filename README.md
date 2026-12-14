@@ -8,6 +8,41 @@ SWEBOK defines the 15 Knowledge Areas of the discipline. This vault studies each
 
 ---
 
+## Pre-flight: set up `~/knowledge_base`
+
+This repo is part of a series that lives side by side in one folder, `knowledge_base` in your home folder. Notes and agent skills point at each other with paths like `~/knowledge_base/swe-knowledge/…`, so the folder name and the repo names matter.
+
+1. **Create the folder** if you don't have it yet (once per machine):
+
+   ```powershell
+   New-Item -ItemType Directory -Force ~\knowledge_base
+   ```
+
+   On Linux or macOS: `mkdir -p ~/knowledge_base`
+2. **Clone into it.** Keep the default folder names. Clone this repo, plus any others from the series you want:
+
+   ```bash
+   cd ~/knowledge_base
+   git clone https://github.com/oat431/swe-knowledge.git
+   ```
+
+3. **Open it in Obsidian** as a vault from `~/knowledge_base/swe-knowledge`.
+
+| Repo | What it holds |
+|---|---|
+| [swe-knowledge](https://github.com/oat431/swe-knowledge) ← this repo | Software engineering: SWEBOK v4, six Bodies of Knowledge, ship-day checklists |
+| [cs-knowledge](https://github.com/oat431/cs-knowledge) | Computer science body of knowledge |
+| [ai-knowledge](https://github.com/oat431/ai-knowledge) | AI engineering |
+| [general-knowledge](https://github.com/oat431/general-knowledge) | Thai curriculum ป.1–ม.6, humanities, book notes |
+| [occupation-knowledge](https://github.com/oat431/occupation-knowledge) | Occupations by lineage of work, including the software engineer career paths |
+| [document_template](https://github.com/oat431/document_template) | Document templates for spec-driven development |
+| [hermes_config_backup](https://github.com/oat431/hermes_config_backup) | Hermes agent souls, skills and the setup runbook |
+| [oralita_md](https://github.com/oat431/oralita_md) | Personal notebook: fitness, home lab, papers, musicals |
+
+`~` is your home folder: `C:\Users\<you>` on Windows, `/home/<you>` on Linux, `/Users/<you>` on macOS. Don't rename the cloned folders: links between repos rely on the names.
+
+---
+
 ## Vault Map
 
 | Sub-vault | What lives there | Notes |
