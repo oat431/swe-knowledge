@@ -202,5 +202,5 @@ flowchart TD
 
 - Complements [[Release]] (migration gates), [[Security]] (data protection), [[../infra-checklist/infra|Infrastructure]] (homelab/AWS hosting).
 - Engine-specific: [[PostgreSQL]], [[MongoDB]], [[valkey-redis|Valkey]].
-- Deep references: SQL standard, your Database vault (`F:\obsidian_note\swe-knowledge\computing-foundation-note\Database\`).
+- Deep references: SQL standard, your Database vault (`~/knowledge_base/swe-knowledge/computing-foundation-note/Database/`).
 - Data quality dimensions and privacy engineering informed by DMBOK v2 and GDPR/CCPA/PDPA frameworks.

@@ -8,7 +8,7 @@ tags: [overview, cyber-security, cybok, essential-documents]
 > Organized by security domain: Governance → Offensive → Defensive → Software → Infrastructure → Advanced
 >
 > ⚠️ **This is a document-only extract.** For the full body of knowledge, see:
-> `F:\obsidian_note\swe-knowledge\body-of-knowledge\CyBOK\`
+> `~/knowledge_base/swe-knowledge/body-of-knowledge/CyBOK/`
 
 **Priority Legend:**
 | Icon | Level | Meaning |
